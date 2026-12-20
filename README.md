@@ -2,7 +2,7 @@
 
 Source of my personal website: **[acoksuz.github.io](https://acoksuz.github.io)**
 
-I'm Caglar Oksuz, an AI engineer and researcher finishing my Ph.D. in Computer Science at Case Western Reserve University (Callahan Fellow, May 2027). I work where foundation models meet trustworthy AI: histopathology foundation models and retrieval at Mayo Clinic, and privacy auditing tools and defenses for deployed ML models.
+I'm Caglar Oksuz, an AI engineer and researcher finishing my Ph.D. in Computer Science at Case Western Reserve University (Callahan Fellow, May 2027). I work where AI models meet trustworthy AI: histopathology foundation models and retrieval at Mayo Clinic, and privacy auditing tools and defenses for deployed ML models.
 
 - 📄 [CV (PDF)](https://acoksuz.github.io/assets/Caglar_Oksuz_CV.pdf)
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=bu1zAmcAAAAJ)
